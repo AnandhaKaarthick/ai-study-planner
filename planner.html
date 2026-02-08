@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Planner | StudyFlow AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 class="logo">StudyFlow AI</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="planner.html">Planner</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="planner">
+    <h2>Create Your Daily Study Plan</h2>
+    <p>Select your energy level and available study time.</p>
+
+    <form id="plannerForm">
+      <label>
+        Available Study Time (hours):
+        <select id="time">
+          <option value="1">1 Hour</option>
+          <option value="2">2 Hours</option>
+          <option value="3">3 Hours</option>
+        </select>
+      </label>
+
+      <label>
+        Energy Level:
+        <select id="energy">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+      </label>
+
+      <button type="submit" class="btn">Generate Plan</button>
+    </form>
+
+    <div id="result" class="result"></div>
+  </section>
+
+  <footer>
+    <p>Designed to reduce stress and increase focus.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
